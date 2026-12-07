@@ -7,7 +7,7 @@ def get_client(api_key: str):
 
 def prettify(client: OpenAI, menu: str) -> str:
     response = client.responses.create(
-        model="gpt-5.6-sol",
+        model="gpt-6.2-sol",
         instructions="""
 You are a helpful lunch menu formatting assistant.
 
